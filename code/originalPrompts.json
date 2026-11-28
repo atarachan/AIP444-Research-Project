@@ -1,0 +1,77 @@
+[
+  {
+    "id": "logic_1",
+    "category": "logic",
+    "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? State the final numerical answer clearly."
+  },
+  {
+    "id": "logic_2",
+    "category": "logic",
+    "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how many minutes would it take 100 machines to make 100 widgets? State the final numerical answer clearly."
+  },
+  {
+    "id": "logic_3",
+    "category": "logic",
+    "prompt": "In a lake, there is a patch of lily pads. Every day, the patch doubles in size. If it takes 48 days for the patch to cover the entire lake, how many days does it take for the patch to cover half of the lake?"
+  },
+  {
+    "id": "logic_4",
+    "category": "logic",
+    "prompt": "A database backup starts at 2:15 PM and transfers 180 GB at a constant speed of 50 MB/s (assume 1 GB = 1,000 MB). At what exact time does the backup finish?"
+  },
+  {
+    "id": "logic_5",
+    "category": "logic",
+    "prompt": "In a room of 4 people (Alice, Bob, Carol, Dave), Alice is older than Bob, Carol is younger than Dave, and Bob is older than Dave. List the 4 people in exact order from oldest to youngest."
+  },
+  {
+    "id": "code_1",
+    "category": "code",
+    "prompt": "Write a TypeScript function `isPalindrome(str: string): boolean` that returns true if the string is a palindrome, ignoring case and all non-alphanumeric characters."
+  },
+  {
+    "id": "code_2",
+    "category": "code",
+    "prompt": "What exact value does this TypeScript code print?\n```ts\nconst arr = [1, 2, 3, 4];\nconst res = arr.filter(x => x % 2 === 0).map(x => x * 3).reduce((a, b) => a + b, 0);\nconsole.log(res);\n```"
+  },
+  {
+    "id": "code_3",
+    "category": "code",
+    "prompt": "Identify the bug in this TypeScript binary search function and provide the fixed line:\n```ts\nfunction binarySearch(arr: number[], target: number): number {\n  let left = 0, right = arr.length;\n  while (left < right) {\n    const mid = Math.floor((left + right) / 2);\n    if (arr[mid] === target) return mid;\n    if (arr[mid] < target) left = mid;\n    else right = mid;\n  }\n  return -1;\n}\n```"
+  },
+  {
+    "id": "code_4",
+    "category": "code",
+    "prompt": "Write a generic TypeScript function `groupBy<T>(items: T[], key: keyof T): Record<string, T[]>` that groups an array of objects by the value of the specified key."
+  },
+  {
+    "id": "code_5",
+    "category": "code",
+    "prompt": "What is the Big-O time complexity of this loop in terms of `n`?\n```ts\nfor (let i = 0; i < n; i++) {\n  for (let j = 1; j < n; j *= 2) {\n    console.log(i, j);\n  }\n}\n```"
+  },
+  {
+    "id": "struct_1",
+    "category": "structured",
+    "prompt": "Extract the name, role, and startDate from the text below. Output ONLY a valid raw JSON object with keys \"name\", \"role\", and \"startDate\" (YYYY-MM-DD). Do not include markdown code fences or extra text.\n\nText: \"On March 4, 2026, Jordan Patel officially joined the infrastructure team as a Senior DevOps Engineer.\""
+  },
+  {
+    "id": "struct_2",
+    "category": "structured",
+    "prompt": "Convert this CSV into a valid JSON array of objects, ensuring `price` and `stock` are JSON numbers (not strings). Output ONLY valid JSON:\n\nitem,price,stock\nKeyboard,79.99,14\nMouse,45.50,0"
+  },
+  {
+    "id": "struct_3",
+    "category": "structured",
+    "prompt": "Write a regular expression that matches valid 24-hour times in `HH:MM` format (from `00:00` to `23:59`) and rejects invalid times like `24:00` or `12:60`."
+  },
+  {
+    "id": "struct_4",
+    "category": "structured",
+    "prompt": "Explain the difference between system RAM and GPU VRAM in exactly 3 bullet points. Each bullet point must be strictly under 15 words and start with a bolded keyword."
+  },
+  {
+    "id": "struct_5",
+    "category": "structured",
+    "prompt": "Given tables `users(id, name)` and `orders(id, user_id, amount)`, write a standard SQL query that returns the top 3 users by total order amount, outputting columns `name` and `total_spent`."
+  }
+]

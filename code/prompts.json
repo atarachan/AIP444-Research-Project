@@ -1,0 +1,32 @@
+[
+  {
+    "id": "logic_1",
+    "category": "logic",
+    "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? State the final numerical answer clearly."
+  },
+  {
+    "id": "logic_4",
+    "category": "logic",
+    "prompt": "A database backup starts at 2:15 PM and transfers 180 GB at a constant speed of 50 MB/s (assume 1 GB = 1,000 MB). At what exact time does the backup finish?"
+  },
+  {
+    "id": "code_1",
+    "category": "code",
+    "prompt": "Write a TypeScript function `isPalindrome(str: string): boolean` that returns true if the string is a palindrome, ignoring case and all non-alphanumeric characters."
+  },
+  {
+    "id": "code_3",
+    "category": "code",
+    "prompt": "Identify the bug in this TypeScript binary search function and provide the fixed line:\n```ts\nfunction binarySearch(arr: number[], target: number): number {\n  let left = 0, right = arr.length;\n  while (left < right) {\n    const mid = Math.floor((left + right) / 2);\n    if (arr[mid] === target) return mid;\n    if (arr[mid] < target) left = mid;\n    else right = mid;\n  }\n  return -1;\n}\n```"
+  },
+  {
+    "id": "struct_1",
+    "category": "structured",
+    "prompt": "Extract the name, role, and startDate from the text below. Output ONLY a valid raw JSON object with keys \"name\", \"role\", and \"startDate\" (YYYY-MM-DD). Do not include markdown code fences or extra text.\n\nText: \"On March 4, 2026, Jordan Patel officially joined the infrastructure team as a Senior DevOps Engineer.\""
+  },
+  {
+    "id": "struct_5",
+    "category": "structured",
+    "prompt": "Given tables `users(id, name)` and `orders(id, user_id, amount)`, write a standard SQL query that returns the top 3 users by total order amount, outputting columns `name` and `total_spent`."
+  }
+]

@@ -1,0 +1,7 @@
+machine,model,promptId,ttftMs,tokensPerSec,promptEvalTokensPerSec,generatedTokens,totalDurationSec,loadDurationSec
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_1,669.16,36.96,81.61,3653,99.43,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_4,388.73,37.73,1154.29,2508,66.78,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_1,316.28,39.03,742.75,578,15.06,0.04
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_3,269.02,37.46,1322.62,4096,109.53,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_1,349.37,39.42,1568.31,243,6.42,0.01
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_5,169.58,39.41,1137.76,437,11.19,0.01

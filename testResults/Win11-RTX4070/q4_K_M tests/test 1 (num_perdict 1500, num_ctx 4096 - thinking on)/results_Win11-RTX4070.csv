@@ -1,0 +1,16 @@
+machine,model,promptId,ttftMs,tokensPerSec,promptEvalTokensPerSec,generatedTokens,totalDurationSec,loadDurationSec
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_1,634.03,38.18,87.86,1500,39.85,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_2,259.81,38.22,1104.69,1500,39.43,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_3,255.36,38.12,1262.43,1500,39.54,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_4,251.76,38.18,1207.19,1500,39.48,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_5,240.3,38.02,1107.42,1500,39.6,0.01
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_1,266.42,38.81,929.96,578,15.07,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_2,208.99,39.6,1140.92,353,9.05,0.01
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_3,217.37,38.84,1766.53,1500,38.76,0.02
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_4,243.59,38.95,1114.71,1500,38.69,0.04
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,code_5,198.96,39.02,1414.04,1500,38.58,0.01
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_1,262.22,39.68,1590.9,243,6.32,0.04
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_2,161.45,39.44,1407.56,641,16.35,0.01
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_3,208.58,38.95,1336.96,1500,38.66,0.02
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_4,260.8,39.79,1078.49,352,9.05,0.03
+Win11-RTX4070,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_5,190.92,39.75,1199.58,437,11.12,0.03

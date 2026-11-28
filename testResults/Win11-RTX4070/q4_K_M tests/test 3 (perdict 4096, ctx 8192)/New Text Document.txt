@@ -1,0 +1,26 @@
+--- explanation ----
+This is a great result—lock this 6-prompt suite and do not change it.
+
+You got a 5/6 (83.3%) pass rate in 5 minutes, and the single failure (code_3) is actually your most valuable data point for the paper. If q4_K_M scored 100%, you wouldn't have much room to see whether q8_0 or fp16 actually improve reasoning accuracy.
+
+Quick Breakdown of Your q4_K_M Run
+logic_1, logic_4, code_1, struct_1, struct_5: All 5 passed cleanly with exact, well-formatted answers.
+
+code_3 (Fail — 4,096 token limit): Look closely at why it failed—it's a textbook reasoning-model failure mode. Because right = arr.length is an exclusive upper bound, right = mid was actually correct and only left = mid was buggy. The 4-bit model misdiagnosed both lines as bugs, then burned all 4,096 tokens agonizing over why the prompt asked for a singular "fixed line."
+
+Now you have a real hypothesis to watch as you scale up precision: Does q8_0 or fp16 avoid that logical mistake and finish code_3 without looping?
+
+=== Testing Model: deepseek-r1:8b-0528-qwen3-q4_K_M ===
+Warming up model...
+Running prompt: logic_1...
+  -> 36.96 tok/s | TTFT: 669.16 ms | Tokens: 3653
+Running prompt: logic_4...
+  -> 37.73 tok/s | TTFT: 388.73 ms | Tokens: 2508
+Running prompt: code_1...
+  -> 39.03 tok/s | TTFT: 316.28 ms | Tokens: 578
+Running prompt: code_3...
+  -> 37.46 tok/s | TTFT: 269.02 ms | Tokens: 4096
+Running prompt: struct_1...
+  -> 39.42 tok/s | TTFT: 349.37 ms | Tokens: 243
+Running prompt: struct_5...
+  -> 39.41 tok/s | TTFT: 169.58 ms | Tokens: 437
