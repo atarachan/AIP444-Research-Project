@@ -1,0 +1,13 @@
+machine,model,promptId,ttftMs,tokensPerSec,promptEvalTokensPerSec,generatedTokens,totalDurationSec,loadDurationSec
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_1,706.38,14.08,80.73,3301,234.96,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q4_K_M,logic_4,870.05,11.94,95.98,2245,188.69,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q4_K_M,code_1,965.15,11.07,51.7,480,44.19,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q4_K_M,code_3,1444.65,3,85.41,4096,369.67,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_1,1178.25,12.95,99.26,288,23.28,0.01
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q4_K_M,struct_5,750.4,12.26,87.87,415,34.44,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q8_0,logic_1,1002.02,2.22,55.6,3478,666.16,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q8_0,logic_4,787.04,2.64,157.25,3308,356.71,0.01
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q8_0,code_1,678.01,11.17,99.5,566,51.18,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q8_0,code_3,939.85,11.17,152.35,524,47.65,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q8_0,struct_1,784.48,11.14,133.06,254,23.39,0
+MacBookAir-M3-16GB,deepseek-r1:8b-0528-qwen3-q8_0,struct_5,647.43,9.61,112.64,4096,426.76,0

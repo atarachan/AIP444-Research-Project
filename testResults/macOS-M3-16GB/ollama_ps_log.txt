@@ -1,0 +1,335 @@
+15:42:35
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+
+15:43:05
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:43:36
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:44:06
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+15:44:36
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+15:45:06
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+15:45:36
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+15:46:07
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+15:46:37
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+15:47:07
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:47:37
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:48:07
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+15:48:37
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+15:49:07
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+15:49:37
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+15:50:07
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:50:37
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:51:08
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:51:38
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+15:52:08
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+15:52:38
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+15:53:08
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+15:53:39
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+15:54:09
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+15:54:39
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+15:56:47
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    Stopping...    
+
+15:57:17
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:12:47
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:13:17
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:13:47
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:14:17
+NAME                                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    6.2 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:14:47
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:15:18
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:15:48
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:16:18
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+16:16:48
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+16:17:18
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+16:17:49
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+16:18:19
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+16:18:49
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+16:19:19
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    47 seconds from now    
+
+16:19:49
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    17 seconds from now    
+
+16:20:19
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:20:50
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:21:20
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:21:50
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:22:20
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:22:50
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:23:21
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:23:51
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:24:21
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:24:51
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:25:21
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:25:51
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+16:41:21
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:41:51
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+16:42:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+16:42:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+16:43:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+16:43:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+16:44:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+16:44:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+17:00:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:00:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:01:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:01:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:02:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+17:02:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+17:03:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+17:03:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+17:04:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+17:04:52
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    4 minutes from now    
+
+17:05:22
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+17:05:53
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    3 minutes from now    
+
+17:06:23
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+17:06:53
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    2 minutes from now    
+
+17:07:23
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+17:07:53
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL                   
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    About a minute from now    
+
+17:08:23
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    47 seconds from now    
+
+17:08:53
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    17 seconds from now    
+
+17:09:23
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:09:53
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:10:23
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
+17:10:53
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL       
+deepseek-r1:8b-0528-qwen3-q8_0    cade62fd2850    9.5 GB    100% GPU     8192       llamacpp    Stopping...    
+
